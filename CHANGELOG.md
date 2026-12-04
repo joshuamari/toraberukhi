@@ -26,6 +26,25 @@ This project uses [Semantic Versioning](https://semver.org/).
 - Optional context, warnings, or migration notes
 -->
 
+## [1.1.3] - 2026-12-02
+
+### Added
+
+- Kawasaki Railcar Manufacturing Co., Ltd. (KRM) in Requester's Information
+- One KRM department: Engineering Control Section, Engineering Strategy Department, Engineering Division
+- Migrations `migrations/2026-12-02_add_krm_company.php`, `migrations/2026-12-02_add_krm_company.sql`, `migrations/2026-12-02_set_krm_department_english.php`, and `migrations/2026-12-02_set_krm_department_english.sql`
+
+### Changed
+
+- Selecting KRM fills the requester name with Yoichi Miyake and the telephone and fax with +81-(0)70-1377-5051
+
+### Notes
+
+- **Required after pull:** run `migrations/2026-12-02_add_krm_company.sql`, then `migrations/2026-12-02_set_krm_department_english.sql`, on the PCS database (or the matching PHP scripts).
+- Copy `js/individual.js` if the database is updated without pulling the rest of the app.
+
+---
+
 ## [1.1.2] - 2026-09-29
 
 ### Changed

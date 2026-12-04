@@ -122,6 +122,11 @@ $(document).on("change", "#reqCompanySel", function () {
   $("#reqName").val("");
   $("#reqTel").val("");
   $("#reqFax").val("");
+  if ($(this).val() == 3) {
+    $("#reqName").val("Yoichi Miyake");
+    $("#reqTel").val("+81-(0)70-1377-5051");
+    $("#reqFax").val("+81-(0)70-1377-5051");
+  }
 });
 
 $(document).on("change", "#reqDeptSel", function () {
@@ -217,6 +222,10 @@ $(document).on("change", "#reqDeptSel", function () {
       $("#reqTel").val("");
       $("#reqFax").val("");
     }
+  } else if ($("#reqCompanySel").val() == 3) {
+    $("#reqName").val("Yoichi Miyake");
+    $("#reqTel").val("+81-(0)70-1377-5051");
+    $("#reqFax").val("+81-(0)70-1377-5051");
   } else {
     $("#reqName").val("");
     $("#reqTel").val("");

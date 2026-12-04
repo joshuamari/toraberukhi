@@ -4,6 +4,24 @@ function getWhatsNewReleases(string $currentVersion = ''): array
 {
     $releases = [
         [
+            'version' => '1.1.3',
+            'date' => '2026-12-02',
+            'highlights' => [
+                [
+                    'type' => 'added',
+                    'text' => 'Kawasaki Railcar Manufacturing Co., Ltd. (KRM) added to Requester\'s Information',
+                ],
+                [
+                    'type' => 'added',
+                    'text' => 'KRM department is Engineering Control Section, Engineering Strategy Department, Engineering Division',
+                ],
+                [
+                    'type' => 'changed',
+                    'text' => 'Selecting KRM fills the requester name and telephone for Yoichi Miyake',
+                ],
+            ],
+        ],
+        [
             'version' => '1.1.2',
             'date' => '2026-09-29',
             'highlights' => [
